@@ -8,8 +8,7 @@ async function seed() {
 
     // Seed team members
     const team = [
-      { name: "Farouk Al-Wahab", role: "Lead Consultant & Chairman", photo: "/team/farouk-al-wahab.jpg", email: "farouk@apvia-sl.com", bio: "Globally certified diplomatic and investments consultant with extensive experience in international relations and African governance." },
-      { name: "Amir Al Malik Bangura", role: "Managing Director", photo: "/team/amir-bangura.jpg", email: "amiralmalik@apvia-sl.com", bio: "Visionary leader with 20+ years in retail management, civil engineering, and project operations. PRINCE2 and Lean Six Sigma certified." },
+      { name: "Amir Al Malik Bangura", role: "CEO/Managing Director", photo: "/team/amir-bangura.jpg", email: "amiralmalik@apvia-sl.com", bio: "Visionary leader with 20+ years in retail management, civil engineering, and project operations. PRINCE2 and Lean Six Sigma certified." },
       { name: "Ibrahim Rogers", role: "Projects & Operations Manager", photo: "/team/ibrahim-rogers.jpg", email: "ibrahimrogers@apvia-sl.com", bio: "Professional Geologist with 15+ years in the Mineral Sands Industry. BSc honours in Geology from Fourah Bay College." },
       { name: "Vincent Davies", role: "HR & Administrative Manager", photo: "/team/vincent-davies.jpg", email: "vincentdavies@apvia-sl.com", bio: "Seasoned HR professional with 16+ years across extractive, fintech and aviation industries. MBA candidate at Nexford University." },
       { name: "Fanta Fadia Kakay", role: "Finance and Procurement Manager", photo: "/team/fanta-kakay.jpg", email: "fanta@apvia-sl.com", bio: "Accomplished banking professional with 13 years experience. Branch Manager at Zenith Bank (SL) Ltd." },

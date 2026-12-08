@@ -8,7 +8,7 @@ const REPLY_MAP: Record<string, string> = {
   invest: "We can help you invest in Sierra Leone's emerging sectors — agriculture, energy, infrastructure, and more. Let's schedule a call at info@apvia-sl.com.",
   contact: "You can reach us at info@apvia-sl.com or call 232 73 88 66 22. We're at 91 Fort Street, Freetown.",
   about: "APVIA Ltd (African Projects Ventures Investments and Advancement Limited) drives sustainable development across West Africa. Learn more at /about.",
-  team: "Our experienced leadership team is available at /team. Key contacts include our CEO and Managing Directors.",
+  team: "Our experienced leadership team is available at /team. Key contacts include our CEO/Managing Director.",
   partner: "We welcome partnerships! Email info@apvia-sl.com with your proposal and our team will respond within 24 hours.",
   hello: "Hello! How can we assist you today?",
   hi: "Hi there! What can APVIA help you with?",
